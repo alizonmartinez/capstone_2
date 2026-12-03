@@ -1,6 +1,12 @@
-# capstone_2
-Capstone 2: Python/Jupyter Notebook
+# Capstone_2
+Capstone 2: EmporiUm Business Analysis with Python
 
-1st assigned state: South Carolina
+This project analyzes sales performance for assignned sales
+territories using Python, Jupyter Notebook, and the libraries
+NumPy, Pandas and Matplotlib.
 
-2nd assigned state: Texas
+Analyst: Alizon Martinez
+
+Territory 1: South Carolina
+
+Territory 2: Texas
