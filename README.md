@@ -10,3 +10,5 @@ Analyst: Alizon Martinez
 Territory 1: South Carolina
 
 Territory 2: Texas
+
+Link to 10 minutes recordings and graphs: https://drive.google.com/drive/folders/1QoDAlM4zxh9-uGzE5wYigDkENXr_dRZi?usp=drive_link 
